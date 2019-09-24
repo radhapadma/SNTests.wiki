@@ -1,0 +1,1 @@
+SNTests are Java programs using Selenium to automate the manual testing of ServiceNow.  The ones automated so far are Incident, Request and Portal.
